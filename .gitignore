@@ -96,3 +96,7 @@ dev.db
 backend-go/patch_fastbump.py
 backend-go/watchdog_failures.txt
 backend-go/watchdog.lock
+
+# HyperNexus runtime state (never track)
+.hypernexus/
+**/.hypernexus/
