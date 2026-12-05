@@ -100,3 +100,11 @@ backend-go/watchdog.lock
 # HyperNexus runtime state (never track)
 .hypernexus/
 **/.hypernexus/
+
+# Generated artifacts
+.pi-lens/cache/
+**/.pi-lens/cache/
+
+# JVM crash dumps
+hs_err_pid*.log
+replay_pid*.log
